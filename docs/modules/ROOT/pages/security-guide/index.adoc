@@ -13,3 +13,9 @@ Message-level security through WS-SecurityPolicy puts the credential inside the 
 * xref:user-guide/ssl-tls-https.adoc[SSL, TLS and HTTPS] - Set up trust stores and key stores for clients and services, move up to mutual TLS, and require TLS through a `TransportBinding` policy. Clients and services take their TLS settings from the Quarkus TLS registry, referenced by name from `application.properties`.
 * xref:user-guide/authentication-authorization.adoc[Authentication and authorization] - Add HTTP Basic credentials to a client, protect WSDL retrieval, and secure service endpoints with Quarkus Security. HTTP Basic authentication on a client is a username and a password in the client configuration, and services rely on the same Quarkus Security mechanisms as any other Quarkus HTTP endpoint, including `@RolesAllowed`.
 * xref:security-guide/ws-securitypolicy-authentication-authorization.adoc[Authentication enforced by WS-SecurityPolicy] - Use it when the authentication requirement must live in the SOAP message, for example a `UsernameToken` or a SAML assertion verified by a callback handler. WS-SecurityPolicy assertions come with the `quarkus-cxf-rt-ws-security` extension, which enforces the policy on the client and on the service.
+
+== Security policy and threat model
+
+* {link-quarkus-cxf-source-tree-base}/SECURITY.md[Security policy] - Find out which versions receive security fixes and how to report a vulnerability privately.
+* {link-quarkus-cxf-source-tree-base}/THREAT_MODEL.md[Threat model] - See which security properties {quarkus-cxf-project-name} provides by default,
+  which ones depend on your configuration, and what remains the responsibility of your application.

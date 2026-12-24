@@ -84,6 +84,20 @@ include::example$<directory-named-after-the-source-test-module>/<file-name>[tag=
 ```
 * Java snippets have to contain imports of all used classes
 
+## Security
+
+Security model: [SECURITY.md](./SECURITY.md) -> [THREAT_MODEL.md](./THREAT_MODEL.md)
+
+* Consult `THREAT_MODEL.md` before reporting, triaging or fixing a security issue.
+  It states what is in scope, which security properties Quarkus CXF provides and which it disclaims,
+  and which findings belong to Apache CXF, Apache WSS4J or Quarkus.
+* Classify every security finding using the triage dispositions of `THREAT_MODEL.md`
+  and check it against the list of known non-findings there.
+* Never disclose a suspected vulnerability in a public issue, pull request or comment.
+  Follow `SECURITY.md` instead.
+* Update `THREAT_MODEL.md` in the same change, if the change alters a default or a security property listed there,
+  adds an extension or a transport, or upgrades CXF or WSS4J.
+
 ## Analyzing code
 
 ### Source code of Maven dependencies
